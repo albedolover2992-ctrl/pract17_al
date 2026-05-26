@@ -1,0 +1,54 @@
+﻿<Window x:Class="prakt17.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="0,0,2,0">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="137*"/>
+            <ColumnDefinition Width="127*"/>
+        </Grid.ColumnDefinitions>
+        <StackPanel Orientation="Vertical" HorizontalAlignment="Left" VerticalAlignment="Top" Width="78" Grid.ColumnSpan="2" Margin="357,0">
+            <Menu HorizontalAlignment="Center" Height="95" VerticalAlignment="Top" Width="72">
+                <MenuItem Header="Задание 1" Click="Task1_Click"/>
+                <MenuItem Header="Задание 2" Click="Task2_Click"/>
+                <MenuItem Header="Задание 3" Click="Task3_Click"/>
+                <MenuItem Header="Задание 4" Click="Task4_Click"/>
+                <Separator/>
+                <MenuItem Header="Выход" Click="Exit_Click" Width="72"/>
+            </Menu>
+        </StackPanel>
+
+        <StackPanel x:Name="Task1" Orientation="Vertical" HorizontalAlignment="Center" VerticalAlignment="Top" Width="318" Grid.ColumnSpan="2" Margin="242,100,232,0" Visibility="Hidden">
+            <Label Content="Задание 1" Background="Aqua" FontSize="20" HorizontalAlignment="Center" Foreground="White" Height="40" Width="318"/>
+            <TextBox x:Name="txt" IsReadOnly="True" FontSize="20" Height="85" TextWrapping="Wrap" Background="LightGray"/>
+            <TextBox x:Name="FindWord" ToolTip="Введите слово для поиска" FontSize="20" Height="30" TextWrapping="Wrap" Background="LightGray"/>
+            <TextBox x:Name="Result" ToolTip="Результат поиска" FontSize="20" Height="30" TextWrapping="Wrap" Background="LightGray" IsReadOnly="True"/>
+            <Button Content="Поиск" FontSize="16" Foreground="White" Click="Find_Click" Background="Aqua" Height="30"/>
+        </StackPanel>
+
+        <StackPanel x:Name="Task2" Orientation="Vertical" HorizontalAlignment="Center" VerticalAlignment="Top" Width="318" Grid.ColumnSpan="2" Margin="242,100,232,0" Visibility="Hidden">
+            <Label Content="Задание 2" Background="Aqua" FontSize="20" HorizontalAlignment="Center" Foreground="White" Height="40" Width="318"/>
+            <TextBox x:Name="txtInputWord2" ToolTip="Введите строку, которая содержит '/'" FontSize="20" Height="30" TextWrapping="Wrap" Background="LightGray"/>
+            <TextBox x:Name="Result2" ToolTip="Результат" FontSize="20" Height="30" TextWrapping="Wrap" Background="LightGray" IsReadOnly="True"/>
+            <TextBox x:Name="Result3" ToolTip="Результат" FontSize="20" Height="30" TextWrapping="Wrap" Background="LightGray" IsReadOnly="True"/>
+            <TextBox x:Name="Result4" ToolTip="Результат" FontSize="20" Height="30" TextWrapping="Wrap" Background="LightGray" IsReadOnly="True"/>
+        </StackPanel>
+
+        <StackPanel x:Name="Task3" Orientation="Vertical" HorizontalAlignment="Center" VerticalAlignment="Top" Width="318" Grid.ColumnSpan="2" Margin="242,100,232,0" Visibility="Hidden">
+            <Label Content="Задание 3" Background="Aqua" FontSize="20" HorizontalAlignment="Center" Foreground="White" Height="40" Width="318"/>
+            <TextBox x:Name="txtInputWord3" ToolTip="Введите строку" FontSize="20" Height="30" TextWrapping="Wrap" Background="LightGray"/>
+            <TextBox x:Name="Result5" ToolTip="Результат" FontSize="20" Height="30" TextWrapping="Wrap" Background="LightGray" IsReadOnly="True"/>
+            <TextBox x:Name="Result6" ToolTip="Результат" FontSize="20" Height="30" TextWrapping="Wrap" Background="LightGray" IsReadOnly="True"/>
+        </StackPanel>
+
+        <StackPanel x:Name="Task4" Orientation="Vertical" HorizontalAlignment="Center" VerticalAlignment="Top" Width="318" Grid.ColumnSpan="2" Margin="242,100,232,0" Visibility="Hidden">
+            <Label Content="Задание 4" Background="Aqua" FontSize="20" HorizontalAlignment="Center" Foreground="White" Height="40" Width="318"/>
+            <TextBox x:Name="txtInputWord4" ToolTip="Введите строку" FontSize="20" Height="30" TextWrapping="Wrap" Background="LightGray"/>
+            <TextBox x:Name="txtInputWorld5" ToolTip="Результат" FontSize="20" Height="30" TextWrapping="Wrap" Background="LightGray" IsReadOnly="True"/>
+            <TextBox x:Name="Result7" ToolTip="Результат" FontSize="20" Height="30" TextWrapping="Wrap" Background="LightGray" IsReadOnly="True"/>
+        </StackPanel>
+    </Grid>
+</Window>

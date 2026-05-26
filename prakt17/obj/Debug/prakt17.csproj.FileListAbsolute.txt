@@ -1,0 +1,14 @@
+D:\whore\prakt17\obj\Debug\MainWindow.g.cs
+D:\whore\prakt17\obj\Debug\App.g.cs
+D:\whore\prakt17\obj\Debug\prakt17_MarkupCompile.cache
+D:\whore\prakt17\obj\Debug\MainWindow.baml
+D:\whore\prakt17\obj\Debug\prakt17.g.resources
+D:\whore\prakt17\obj\Debug\prakt17.Properties.Resources.resources
+D:\whore\prakt17\obj\Debug\prakt17.csproj.GenerateResource.cache
+D:\whore\prakt17\obj\Debug\prakt17.csproj.CoreCompileInputs.cache
+D:\whore\prakt17\bin\Debug\prakt17.exe.config
+D:\whore\prakt17\bin\Debug\prakt17.exe
+D:\whore\prakt17\bin\Debug\prakt17.pdb
+D:\whore\prakt17\obj\Debug\prakt17.exe
+D:\whore\prakt17\obj\Debug\prakt17.pdb
+D:\whore\prakt17\obj\Debug\prakt17.csproj.AssemblyReference.cache
